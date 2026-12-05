@@ -1,0 +1,102 @@
+Here’s a high-quality, ready-to-use vibe-coding prompt you can paste directly into Cursor, Claude, v0, Lovable, or any other AI coding tool:
+
+Email for the project : onlinestudies114@gmail.com / Za@2010
+
+--> Connect to Penacity-Cluster-1 :
+
+	-> Copy and save database user credentials :
+
+Username : onlinestudies114_db_user
+
+Password : tPDFv11OrFjUt0Lz
+
+	-> Connect to your MongoDB deployment:
+
+mongodb_name = mongodb+srv://<db_username>:tPDFv11OrFjUt0Lz@penacity-cluster-1.cyhxylf.mongodb.net/
+
+
+
+Instructions for the AI :
+
+Please I want you to act as my Senior Fullstack expert, because I am about to redesign my website or web application using the latest modern technologies
+
+---
+
+**Prompt:**
+
+Build a complete, modern, fully responsive cybersecurity company website for **Penacity** (https://www.penacity.us) using the following exact tech stack and requirements:
+
+### Tech Stack
+- **Frontend**: Next.js 14+ (App Router) using **only JavaScript** (no TypeScript)
+- **Styling**: Tailwind CSS + modern icons (Lucide React or Heroicons)
+- **Backend**: Python + FastAPI
+- **Database**: MongoDB (use separate collections for each form)
+- **Images**: Generate and use high-quality AI-generated images that closely match the original website’s visual style (dark cyber theme, orange accents, shield logo, military/tech aesthetic)
+
+### Core Requirements
+
+1. **Persistent Layout**
+   - Every page must share the exact same Header and Footer.
+   - Header and Footer must stay fixed/sticky while navigating between routes.
+   - Use Next.js layout system (`app/layout.js`) so header + footer never re-render on route change.
+
+2. **Header**
+   - Logo on the left (use the original shield logo style).
+   - Navigation links: Home, About, Services, Government, Careers, Contact.
+   - “Get a free quote today!” button (prominent orange CTA).
+   - Fully responsive: on mobile/tablet show a clean hamburger menu that opens a smooth slide-over or dropdown.
+   - Active link highlighting.
+
+3. **Footer**
+   - Dark/orange professional footer matching the original.
+   - Address, Links, Legal sections.
+   - Social icons if applicable.
+   - Copyright.
+
+4. **Pages & Routes** (must match these paths)
+   - `/` → Home
+   - `/about` → About Us
+   - `/services` → Services
+   - `/government` or `/fedservices` → Government / Federal Services
+   - `/careers` → Careers
+   - `/contact` → Contact
+   - `/quote` → Get a Free Quote page
+
+5. **Forms & Database**
+   - **Careers page**: Job application form → store in MongoDB collection `career_applications`
+   - **Get a Free Quote page**: Quote request form → store in MongoDB collection `quote_requests`
+   - Backend: FastAPI endpoints that receive the form data and save it to the correct MongoDB collection.
+   - Frontend should show success/error toast messages after submission.
+
+6. **Design Direction**
+   - Modern, premium cybersecurity aesthetic.
+   - Dark backgrounds, orange (#f97316 / #ea580c) accents, high contrast.
+   - Use high-quality AI-generated images for:
+     - Hero backgrounds
+     - Team/management photos (professional headshots)
+     - Service cards
+     - Federal/military-themed imagery
+     - Contact page cityscape background
+   - Smooth animations, good spacing, excellent mobile experience.
+   - Keep the overall structure and content spirit of the original site but make it look like a 2025 premium SaaS/cybersecurity company.
+
+7. **Additional Details**
+   - Make the site fully responsive (mobile, tablet, desktop, large screens).
+   - Use modern card designs, hover effects, and clean typography.
+   - Include the original company messaging (Veteran-Owned, SDVOSB, etc.) where appropriate.
+   - Management team section on the About page with generated professional headshots.
+   - Clean, production-ready code structure.
+
+### Deliverables Expected
+- Complete Next.js frontend (App Router, JavaScript only)
+- FastAPI backend with MongoDB integration
+- Proper form handling for Careers and Quote pages
+- Shared fixed Header + Footer on every page
+- Hamburger menu for mobile
+- High-quality AI-generated assets
+- Clean, modern, responsive UI that feels premium
+
+Start by scaffolding the Next.js project with Tailwind, set up the shared layout with Header/Footer, then build the pages one by one, and finally implement the FastAPI + MongoDB forms.
+
+---
+
